@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Customer_Name,Segment,Region,State,Category,Sub_Category,Product_Name,Quantity,Sales,Profit
+ORD-0001,2024-03-06,Customer 093,Corporate,East,Ohio,Technology,Machines,Machines Product 12,3,723.78,-128.83
+ORD-0002,2025-07-18,Customer 087,Consumer,West,New York,Office Supplies,Paper,Paper Product 12,4,485.58,163.78
+ORD-0003,2025-04-22,Customer 124,Consumer,West,Washington,Office Supplies,Storage,Storage Product 28,2,177.5,50.77
+ORD-0004,2024-11-16,Customer 153,Corporate,West,Illinois,Office Supplies,Labels,Labels Product 16,8,1484.03,340.38
+ORD-0005,2024-11-12,Customer 037,Corporate,West,Georgia,Office Supplies,Paper,Paper Product 19,1,196.99,21.1
+ORD-0006,2025-09-18,Customer 169,Consumer,Central,Texas,Furniture,Bookcases,Bookcases Product 25,5,226.87,-2.41
+ORD-0007,2024-03-03,Customer 171,Corporate,South,California,Office Supplies,Binders,Binders Product 03,8,615.36,-9.84
+ORD-0008,2025-05-24,Customer 104,Corporate,East,Washington,Office Supplies,Paper,Paper Product 23,1,134.75,22.44
+ORD-0009,2024-05-27,Customer 168,Corporate,West,Washington,Technology,Machines,Machines Product 03,2,81.14,-4.85
+ORD-0010,2024-03-09,Customer 121,Corporate,West,Ohio,Office Supplies,Storage,Storage Product 23,2,197.5,31.19
+ORD-0011,2025-01-19,Customer 029,Consumer,West,Illinois,Furniture,Furnishings,Furnishings Product 14,3,144.59,36.14
+ORD-0012,2025-12-13,Customer 169,Corporate,Central,Texas,Office Supplies,Paper,Paper Product 12,8,1761.94,407.58
+ORD-0013,2025-06-21,Customer 022,Home Office,Central,California,Technology,Phones,Phones Product 04,4,957.38,100.89
+ORD-0014,2025-07-09,Customer 082,Consumer,Central,Georgia,Office Supplies,Paper,Paper Product 14,1,232.51,-4.7
+ORD-0015,2025-06-07,Customer 141,Home Office,West,California,Office Supplies,Paper,Paper Product 27,6,228.48,-33.64
+ORD-0016,2025-07-27,Customer 180,Consumer,South,Illinois,Office Supplies,Labels,Labels Product 03,6,1134.4,166.29
+ORD-0017,2025-01-09,Customer 026,Consumer,East,California,Technology,Copiers,Copiers Product 28,4,877.12,200.39
+ORD-0018,2024-04-03,Customer 010,Consumer,East,Georgia,Office Supplies,Labels,Labels Product 08,2,345.62,-8.84
+ORD-0019,2025-09-05,Customer 168,Corporate,East,Ohio,Technology,Phones,Phones Product 26,8,1744.11,454.7
+ORD-0020,2024-11-24,Customer 091,Consumer,East,California,Furniture,Tables,Tables Product 26,6,1264.15,178.31
+ORD-0021,2024-12-31,Customer 049,Consumer,Central,Washington,Furniture,Furnishings,Furnishings Product 19,1,201.09,67.67
+ORD-0022,2024-09-27,Customer 160,Consumer,Central,New York,Furniture,Chairs,Chairs Product 03,2,402.01,97.04
+ORD-0023,2024-05-13,Customer 142,Consumer,South,Florida,Furniture,Tables,Tables Product 05,5,905.52,153.43
+ORD-0024,2025-11-07,Customer 126,Corporate,West,Texas,Technology,Machines,Machines Product 05,5,922.96,243.43
+ORD-0025,2025-07-24,Customer 022,Consumer,West,California,Office Supplies,Storage,Storage Product 10,2,88.95,13.27
+ORD-0026,2025-04-15,Customer 075,Corporate,Central,Georgia,Office Supplies,Labels,Labels Product 18,8,953.51,-57.92
+ORD-0027,2024-10-20,Customer 086,Consumer,East,New York,Office Supplies,Labels,Labels Product 17,4,277.45,4.04
+ORD-0028,2025-08-23,Customer 057,Corporate,Central,Texas,Office Supplies,Storage,Storage Product 13,5,1110.91,286.24
+ORD-0029,2025-02-02,Customer 133,Consumer,West,Ohio,Office Supplies,Storage,Storage Product 16,7,1743.71,348.21
+ORD-0030,2024-11-19,Customer 151,Consumer,South,California,Office Supplies,Binders,Binders Product 03,5,712.03,144.9
+ORD-0031,2024-11-24,Customer 061,Consumer,East,California,Technology,Copiers,Copiers Product 23,5,275.27,66.69
+ORD-0032,2024-06-14,Customer 068,Home Office,South,Washington,Furniture,Tables,Tables Product 04,4,199.13,8.69
+ORD-0033,2024-03-08,Customer 139,Home Office,South,Texas,Office Supplies,Storage,Storage Product 22,4,370.33,68.81
+ORD-0034,2025-02-08,Customer 038,Consumer,Central,Washington,Office Supplies,Labels,Labels Product 05,6,904.94,190.22
+ORD-0035,2025-10-10,Customer 152,Corporate,South,Illinois,Technology,Copiers,Copiers Product 14,2,554.73,59.38
+ORD-0036,2024-02-16,Customer 079,Corporate,East,New York,Office Supplies,Binders,Binders Product 06,1,135.66,11.75
+ORD-0037,2025-09-18,Customer 053,Consumer,East,Washington,Technology,Copiers,Copiers Product 15,2,282.67,75.68
+ORD-0038,2025-08-27,Customer 115,Home Office,East,Ohio,Furniture,Tables,Tables Product 23,7,1291.98,128.67
+ORD-0039,2024-07-21,Customer 061,Corporate,West,Illinois,Furniture,Bookcases,Bookcases Product 24,8,1901.59,374.2
+ORD-0040,2025-04-06,Customer 106,Home Office,Central,Illinois,Technology,Accessories,Accessories Product 15,3,717.82,-13.88
+ORD-0041,2024-04-30,Customer 166,Consumer,East,California,Office Supplies,Storage,Storage Product 11,8,1436.69,54.79
+ORD-0042,2025-07-07,Customer 081,Home Office,East,Illinois,Furniture,Tables,Tables Product 01,6,549.9,-24.07
+ORD-0043,2025-05-26,Customer 177,Corporate,Central,Georgia,Furniture,Chairs,Chairs Product 23,6,1060.42,296.66
+ORD-0044,2024-09-15,Customer 141,Home Office,Central,Illinois,Technology,Machines,Machines Product 22,5,1218.85,262.94
+ORD-0045,2024-02-19,Customer 175,Corporate,Central,Ohio,Office Supplies,Storage,Storage Product 23,4,1103.22,176.39
+ORD-0046,2025-12-09,Customer 008,Consumer,West,Georgia,Technology,Machines,Machines Product 30,3,658.31,44.46
+ORD-0047,2024-11-21,Customer 143,Consumer,South,Illinois,Office Supplies,Binders,Binders Product 25,1,31.07,1.7
+ORD-0048,2025-10-13,Customer 068,Consumer,South,Georgia,Technology,Accessories,Accessories Product 21,1,21.25,0.13
+ORD-0049,2025-05-09,Customer 134,Home Office,South,Georgia,Technology,Machines,Machines Product 08,6,1355.02,215.44
+ORD-0050,2025-07-22,Customer 093,Consumer,South,Ohio,Office Supplies,Paper,Paper Product 13,8,1537.78,286.85
+ORD-0051,2025-07-08,Customer 154,Consumer,Central,Georgia,Technology,Machines,Machines Product 09,4,410.66,179.01
+ORD-0052,2024-05-22,Customer 160,Consumer,West,Washington,Office Supplies,Binders,Binders Product 11,5,295.13,58.89
+ORD-0053,2024-09-22,Customer 054,Home Office,South,California,Technology,Accessories,Accessories Product 18,6,713.76,80.63
+ORD-0054,2024-12-06,Customer 071,Corporate,Central,New York,Technology,Copiers,Copiers Product 05,1,256.96,90.38
+ORD-0055,2024-12-29,Customer 004,Consumer,East,Georgia,Office Supplies,Paper,Paper Product 11,5,656.46,99.31
+ORD-0056,2024-02-01,Customer 098,Corporate,South,Florida,Office Supplies,Labels,Labels Product 08,5,426.98,51.33
+ORD-0057,2025-02-02,Customer 134,Corporate,South,California,Office Supplies,Labels,Labels Product 09,8,1349.46,219.54
+ORD-0058,2024-04-22,Customer 158,Consumer,West,New York,Furniture,Tables,Tables Product 24,3,255.13,46.03
+ORD-0059,2025-06-26,Customer 180,Consumer,West,Florida,Technology,Machines,Machines Product 06,8,1531.92,119.11
+ORD-0060,2025-05-13,Customer 172,Corporate,East,Texas,Office Supplies,Binders,Binders Product 02,3,442.39,44.46
+ORD-0061,2025-11-04,Customer 045,Consumer,East,New York,Technology,Machines,Machines Product 16,1,25.82,0.52
+ORD-0062,2025-06-27,Customer 070,Consumer,East,Florida,Office Supplies,Paper,Paper Product 07,6,146.78,1.89
+ORD-0063,2024-09-24,Customer 001,Consumer,West,Texas,Office Supplies,Binders,Binders Product 01,2,76.97,0.45
+ORD-0064,2025-12-07,Customer 078,Consumer,West,Illinois,Office Supplies,Binders,Binders Product 08,4,881.27,6.46
+ORD-0065,2024-10-26,Customer 123,Consumer,East,Texas,Office Supplies,Storage,Storage Product 28,7,490.59,80.41
+ORD-0066,2024-08-25,Customer 028,Corporate,West,California,Furniture,Tables,Tables Product 28,2,41.77,4.49
+ORD-0067,2025-10-23,Customer 020,Consumer,East,California,Furniture,Furnishings,Furnishings Product 18,2,353.36,88.41
+ORD-0068,2024-09-27,Customer 154,Consumer,South,Georgia,Office Supplies,Storage,Storage Product 24,3,529.2,101.58
+ORD-0069,2024-02-25,Customer 082,Home Office,West,California,Technology,Accessories,Accessories Product 11,5,860.66,296.26
+ORD-0070,2024-12-08,Customer 109,Corporate,West,Washington,Technology,Phones,Phones Product 10,1,66.85,13.79
+ORD-0071,2025-08-03,Customer 004,Consumer,East,Ohio,Furniture,Furnishings,Furnishings Product 22,4,212.05,-5.0
+ORD-0072,2024-05-18,Customer 107,Home Office,West,Washington,Technology,Copiers,Copiers Product 21,2,84.56,13.05
+ORD-0073,2024-12-03,Customer 001,Home Office,Central,Illinois,Furniture,Furnishings,Furnishings Product 18,3,37.53,12.97
+ORD-0074,2024-04-04,Customer 097,Home Office,South,Washington,Furniture,Bookcases,Bookcases Product 02,4,708.51,79.26
+ORD-0075,2025-05-16,Customer 151,Corporate,West,Texas,Office Supplies,Paper,Paper Product 07,8,103.52,25.83
+ORD-0076,2024-12-13,Customer 100,Corporate,West,Illinois,Technology,Copiers,Copiers Product 22,2,231.51,40.63
+ORD-0077,2024-08-29,Customer 076,Home Office,South,California,Office Supplies,Binders,Binders Product 24,2,295.93,31.29
+ORD-0078,2024-06-14,Customer 161,Consumer,West,Florida,Office Supplies,Binders,Binders Product 05,7,808.09,128.72
+ORD-0079,2025-02-16,Customer 155,Consumer,East,New York,Technology,Accessories,Accessories Product 15,8,2049.78,-19.37
+ORD-0080,2025-05-03,Customer 094,Consumer,South,Illinois,Technology,Machines,Machines Product 24,4,838.99,-160.03
+ORD-0081,2025-11-17,Customer 156,Home Office,East,California,Office Supplies,Binders,Binders Product 07,6,1350.5,122.69
+ORD-0082,2024-11-15,Customer 068,Home Office,East,Washington,Technology,Accessories,Accessories Product 12,8,1629.22,193.56
+ORD-0083,2024-04-27,Customer 074,Corporate,Central,Illinois,Office Supplies,Binders,Binders Product 15,4,686.73,59.46
+ORD-0084,2025-08-30,Customer 024,Consumer,West,California,Furniture,Tables,Tables Product 11,7,366.11,66.26
+ORD-0085,2025-04-04,Customer 136,Consumer,East,Florida,Technology,Machines,Machines Product 07,4,990.57,46.34
+ORD-0086,2025-05-26,Customer 047,Consumer,Central,California,Furniture,Tables,Tables Product 29,4,81.15,0.73
+ORD-0087,2024-03-11,Customer 046,Consumer,West,New York,Office Supplies,Storage,Storage Product 27,2,176.36,20.74
+ORD-0088,2024-08-16,Customer 172,Home Office,South,Georgia,Technology,Phones,Phones Product 10,3,82.61,13.6
+ORD-0089,2025-07-14,Customer 112,Home Office,East,California,Office Supplies,Binders,Binders Product 08,6,933.14,75.58
+ORD-0090,2025-08-30,Customer 133,Corporate,South,Ohio,Furniture,Chairs,Chairs Product 13,5,442.6,-24.02
+ORD-0091,2024-11-13,Customer 170,Consumer,South,Washington,Technology,Phones,Phones Product 04,5,204.09,21.01
+ORD-0092,2025-08-10,Customer 075,Consumer,South,Georgia,Furniture,Chairs,Chairs Product 22,6,782.17,43.29
+ORD-0093,2025-09-06,Customer 096,Consumer,South,New York,Technology,Machines,Machines Product 05,5,377.83,-36.16
+ORD-0094,2024-10-09,Customer 094,Corporate,South,Florida,Technology,Phones,Phones Product 17,3,424.34,46.52
+ORD-0095,2025-10-17,Customer 172,Consumer,East,Texas,Office Supplies,Binders,Binders Product 05,2,278.22,91.17
+ORD-0096,2024-07-29,Customer 006,Consumer,East,California,Office Supplies,Labels,Labels Product 10,7,282.49,43.9
+ORD-0097,2024-06-23,Customer 096,Consumer,West,Texas,Office Supplies,Paper,Paper Product 25,5,294.64,-65.31
+ORD-0098,2025-05-13,Customer 166,Consumer,West,Georgia,Technology,Accessories,Accessories Product 11,7,706.0,31.45
+ORD-0099,2025-04-09,Customer 143,Corporate,Central,Illinois,Technology,Machines,Machines Product 14,6,393.91,57.4
+ORD-0100,2024-04-12,Customer 051,Home Office,East,Ohio,Office Supplies,Labels,Labels Product 04,3,74.64,17.98
+ORD-0101,2025-08-30,Customer 166,Consumer,Central,Washington,Furniture,Furnishings,Furnishings Product 14,2,189.62,0.95
+ORD-0102,2024-05-25,Customer 172,Consumer,Central,California,Office Supplies,Storage,Storage Product 21,5,506.09,79.73
+ORD-0103,2025-08-10,Customer 161,Consumer,East,Florida,Technology,Machines,Machines Product 16,3,635.69,128.74
+ORD-0104,2024-01-06,Customer 066,Home Office,West,Georgia,Office Supplies,Paper,Paper Product 17,6,1253.25,146.42
+ORD-0105,2025-08-04,Customer 076,Home Office,Central,Washington,Technology,Machines,Machines Product 13,3,552.01,23.45
+ORD-0106,2025-07-28,Customer 121,Consumer,East,New York,Office Supplies,Binders,Binders Product 01,3,558.9,123.38
+ORD-0107,2025-07-23,Customer 155,Corporate,East,Texas,Office Supplies,Labels,Labels Product 04,8,600.78,4.49
+ORD-0108,2025-04-30,Customer 122,Consumer,East,Georgia,Furniture,Furnishings,Furnishings Product 17,3,766.83,137.4
+ORD-0109,2024-12-10,Customer 046,Corporate,South,Washington,Office Supplies,Labels,Labels Product 30,6,1068.78,273.03
+ORD-0110,2025-05-29,Customer 073,Consumer,Central,New York,Office Supplies,Binders,Binders Product 14,5,1230.15,305.49
+ORD-0111,2024-07-21,Customer 099,Consumer,South,Ohio,Technology,Copiers,Copiers Product 11,7,988.63,140.61
+ORD-0112,2025-07-23,Customer 152,Home Office,South,Georgia,Furniture,Tables,Tables Product 23,3,822.21,-15.63
+ORD-0113,2025-02-09,Customer 044,Consumer,West,New York,Technology,Phones,Phones Product 08,6,1100.34,197.34
+ORD-0114,2024-12-01,Customer 147,Consumer,West,New York,Office Supplies,Binders,Binders Product 01,6,1452.45,76.51
+ORD-0115,2025-01-04,Customer 025,Home Office,South,California,Office Supplies,Binders,Binders Product 12,2,437.24,-1.64
+ORD-0116,2025-02-19,Customer 077,Consumer,East,New York,Technology,Accessories,Accessories Product 30,1,176.55,10.52
+ORD-0117,2024-01-28,Customer 049,Corporate,East,Florida,Furniture,Furnishings,Furnishings Product 04,2,497.36,40.29
+ORD-0118,2024-04-12,Customer 100,Consumer,East,Ohio,Technology,Machines,Machines Product 20,5,721.04,162.52
+ORD-0119,2024-06-28,Customer 018,Consumer,South,New York,Technology,Phones,Phones Product 10,1,205.97,50.84
+ORD-0120,2024-03-24,Customer 122,Consumer,West,Washington,Office Supplies,Paper,Paper Product 25,3,312.32,66.86
+ORD-0121,2024-11-16,Customer 135,Consumer,West,Texas,Technology,Copiers,Copiers Product 27,2,451.96,-3.74
+ORD-0122,2025-05-02,Customer 028,Consumer,South,Illinois,Furniture,Bookcases,Bookcases Product 02,3,459.61,5.22
+ORD-0123,2025-04-22,Customer 007,Corporate,West,New York,Furniture,Chairs,Chairs Product 06,1,185.41,63.51
+ORD-0124,2024-12-09,Customer 098,Home Office,South,Florida,Furniture,Chairs,Chairs Product 12,5,1154.11,341.39
+ORD-0125,2025-09-16,Customer 091,Corporate,West,New York,Technology,Machines,Machines Product 12,2,424.14,142.62
+ORD-0126,2025-02-16,Customer 022,Corporate,East,Texas,Furniture,Bookcases,Bookcases Product 06,8,251.1,21.06
+ORD-0127,2024-02-27,Customer 025,Home Office,West,Georgia,Technology,Phones,Phones Product 12,7,1300.34,277.93
+ORD-0128,2025-07-12,Customer 035,Home Office,South,Georgia,Technology,Copiers,Copiers Product 09,4,272.23,23.52
+ORD-0129,2025-02-23,Customer 150,Corporate,Central,Illinois,Technology,Phones,Phones Product 02,4,805.06,64.88
+ORD-0130,2025-04-08,Customer 076,Consumer,West,New York,Office Supplies,Binders,Binders Product 17,3,642.45,-39.85
+ORD-0131,2025-02-16,Customer 057,Corporate,West,Ohio,Office Supplies,Labels,Labels Product 02,2,322.87,10.97
+ORD-0132,2025-02-08,Customer 117,Home Office,East,California,Furniture,Chairs,Chairs Product 15,7,383.41,43.36
+ORD-0133,2024-03-07,Customer 039,Consumer,South,New York,Office Supplies,Labels,Labels Product 21,3,501.99,-8.71
+ORD-0134,2025-02-12,Customer 077,Consumer,East,Washington,Furniture,Furnishings,Furnishings Product 26,1,55.91,6.58
+ORD-0135,2025-08-03,Customer 065,Consumer,West,Florida,Office Supplies,Binders,Binders Product 07,5,400.14,94.6
+ORD-0136,2024-08-09,Customer 020,Consumer,South,Florida,Technology,Phones,Phones Product 04,7,275.58,-38.57
+ORD-0137,2025-03-16,Customer 095,Corporate,South,Texas,Technology,Copiers,Copiers Product 13,6,1674.58,36.66
+ORD-0138,2024-01-23,Customer 146,Corporate,South,New York,Office Supplies,Binders,Binders Product 15,8,434.66,-2.06
+ORD-0139,2024-09-10,Customer 072,Consumer,South,Washington,Office Supplies,Binders,Binders Product 10,7,1169.37,155.75
+ORD-0140,2024-11-14,Customer 107,Home Office,East,Florida,Furniture,Furnishings,Furnishings Product 13,1,105.56,7.0
+ORD-0141,2025-12-18,Customer 071,Home Office,South,Georgia,Office Supplies,Binders,Binders Product 18,6,585.36,144.04
+ORD-0142,2024-06-05,Customer 058,Corporate,Central,Illinois,Office Supplies,Binders,Binders Product 03,3,306.12,38.38
+ORD-0143,2024-07-20,Customer 039,Consumer,Central,Illinois,Furniture,Bookcases,Bookcases Product 08,7,1127.33,139.85
+ORD-0144,2024-10-25,Customer 121,Corporate,South,Ohio,Technology,Copiers,Copiers Product 12,1,22.3,6.78
+ORD-0145,2025-12-25,Customer 007,Consumer,Central,California,Technology,Copiers,Copiers Product 01,5,965.37,167.63
+ORD-0146,2025-09-14,Customer 084,Consumer,South,Georgia,Technology,Phones,Phones Product 10,2,18.98,3.04
+ORD-0147,2024-01-26,Customer 049,Corporate,West,Texas,Technology,Copiers,Copiers Product 15,1,51.68,4.27
+ORD-0148,2024-06-19,Customer 155,Home Office,South,Georgia,Office Supplies,Paper,Paper Product 27,7,413.21,5.85
+ORD-0149,2025-08-22,Customer 087,Corporate,East,Washington,Office Supplies,Paper,Paper Product 19,5,807.57,-135.42
+ORD-0150,2024-02-12,Customer 022,Consumer,West,California,Office Supplies,Labels,Labels Product 09,2,448.34,21.96
+ORD-0151,2025-09-16,Customer 094,Consumer,South,Illinois,Office Supplies,Storage,Storage Product 05,8,1072.96,292.76
+ORD-0152,2024-07-24,Customer 008,Corporate,West,Georgia,Office Supplies,Paper,Paper Product 07,2,267.18,44.13
+ORD-0153,2025-10-31,Customer 018,Consumer,East,Texas,Furniture,Bookcases,Bookcases Product 25,2,531.34,86.3
+ORD-0154,2024-08-02,Customer 157,Corporate,East,Texas,Technology,Phones,Phones Product 13,8,1444.09,49.47
+ORD-0155,2024-11-13,Customer 173,Home Office,Central,Illinois,Furniture,Chairs,Chairs Product 10,4,75.95,3.2
+ORD-0156,2025-04-28,Customer 151,Home Office,East,California,Technology,Accessories,Accessories Product 26,7,279.73,60.6
+ORD-0157,2024-04-02,Customer 103,Home Office,Central,Georgia,Furniture,Bookcases,Bookcases Product 02,7,812.33,68.77
+ORD-0158,2025-02-10,Customer 052,Consumer,West,Washington,Technology,Accessories,Accessories Product 27,5,1351.55,391.19
+ORD-0159,2025-01-03,Customer 152,Home Office,South,Georgia,Office Supplies,Storage,Storage Product 24,5,1323.0,168.13
+ORD-0160,2025-07-26,Customer 175,Home Office,Central,Florida,Office Supplies,Binders,Binders Product 14,2,399.43,-85.5
+ORD-0161,2025-12-28,Customer 017,Consumer,West,Washington,Office Supplies,Binders,Binders Product 14,1,29.06,4.95
+ORD-0162,2025-04-29,Customer 029,Consumer,Central,Ohio,Technology,Copiers,Copiers Product 07,3,191.95,67.85
+ORD-0163,2024-10-25,Customer 043,Home Office,South,Georgia,Office Supplies,Storage,Storage Product 02,1,21.36,2.25
+ORD-0164,2024-10-23,Customer 097,Home Office,Central,Illinois,Furniture,Chairs,Chairs Product 25,3,534.81,102.46
+ORD-0165,2024-11-01,Customer 063,Home Office,South,Florida,Office Supplies,Storage,Storage Product 14,2,65.28,25.95
+ORD-0166,2025-08-17,Customer 098,Corporate,West,Texas,Technology,Copiers,Copiers Product 20,1,57.72,17.21
+ORD-0167,2024-08-22,Customer 130,Consumer,West,Ohio,Office Supplies,Paper,Paper Product 06,7,377.53,36.8
+ORD-0168,2024-05-01,Customer 092,Consumer,West,California,Furniture,Bookcases,Bookcases Product 15,1,126.77,-28.48
+ORD-0169,2024-09-01,Customer 107,Consumer,West,Illinois,Office Supplies,Labels,Labels Product 02,6,420.04,47.35
+ORD-0170,2024-01-17,Customer 086,Home Office,West,Washington,Technology,Phones,Phones Product 20,3,73.23,14.0
+ORD-0171,2024-03-18,Customer 155,Corporate,West,Florida,Technology,Copiers,Copiers Product 20,2,359.3,123.68
+ORD-0172,2024-03-06,Customer 077,Consumer,South,California,Office Supplies,Labels,Labels Product 23,5,1144.49,154.31
+ORD-0173,2025-07-17,Customer 024,Corporate,East,California,Office Supplies,Storage,Storage Product 23,3,186.04,23.89
+ORD-0174,2025-06-11,Customer 173,Consumer,West,Florida,Technology,Machines,Machines Product 09,1,50.0,16.74
+ORD-0175,2025-05-23,Customer 128,Corporate,South,Ohio,Office Supplies,Paper,Paper Product 15,2,111.3,26.2
+ORD-0176,2024-12-03,Customer 023,Consumer,West,Texas,Furniture,Tables,Tables Product 03,4,630.66,0.88
+ORD-0177,2025-06-07,Customer 147,Corporate,South,New York,Office Supplies,Paper,Paper Product 08,1,129.92,8.06
+ORD-0178,2024-04-27,Customer 071,Consumer,East,Texas,Office Supplies,Paper,Paper Product 10,3,220.6,27.54
+ORD-0179,2025-10-19,Customer 055,Consumer,East,Illinois,Furniture,Tables,Tables Product 23,6,650.65,-46.77
+ORD-0180,2024-12-31,Customer 157,Corporate,West,Florida,Technology,Accessories,Accessories Product 27,1,279.68,-55.93
+ORD-0181,2025-11-15,Customer 015,Consumer,South,Florida,Technology,Machines,Machines Product 15,7,86.09,-10.86
+ORD-0182,2024-04-21,Customer 151,Corporate,Central,Texas,Office Supplies,Binders,Binders Product 24,6,225.33,3.35
+ORD-0183,2024-12-29,Customer 161,Home Office,South,Washington,Technology,Copiers,Copiers Product 09,1,93.5,14.81
+ORD-0184,2025-05-23,Customer 101,Consumer,South,Texas,Office Supplies,Storage,Storage Product 06,8,708.75,125.78
+ORD-0185,2024-12-27,Customer 151,Consumer,South,Washington,Furniture,Bookcases,Bookcases Product 06,1,193.32,8.23
+ORD-0186,2024-11-21,Customer 026,Home Office,West,Florida,Technology,Copiers,Copiers Product 08,7,1346.36,-10.26
+ORD-0187,2024-05-01,Customer 078,Consumer,South,Ohio,Furniture,Tables,Tables Product 24,1,125.64,16.71
+ORD-0188,2024-10-05,Customer 039,Home Office,West,New York,Technology,Machines,Machines Product 30,7,64.2,16.27
+ORD-0189,2024-06-23,Customer 146,Consumer,East,New York,Furniture,Chairs,Chairs Product 23,6,193.32,22.36
+ORD-0190,2024-08-08,Customer 074,Consumer,East,Illinois,Office Supplies,Paper,Paper Product 20,5,692.01,-27.12
+ORD-0191,2025-05-14,Customer 073,Consumer,South,Georgia,Office Supplies,Paper,Paper Product 22,6,1554.9,496.53
+ORD-0192,2025-04-05,Customer 037,Consumer,East,Texas,Technology,Copiers,Copiers Product 09,2,116.84,34.23
+ORD-0193,2025-03-19,Customer 048,Corporate,South,New York,Technology,Phones,Phones Product 05,6,495.39,61.87
+ORD-0194,2024-09-21,Customer 153,Consumer,West,California,Technology,Machines,Machines Product 05,4,466.32,18.08
+ORD-0195,2025-12-01,Customer 166,Consumer,South,California,Office Supplies,Binders,Binders Product 07,4,957.88,-144.94
+ORD-0196,2024-03-04,Customer 112,Consumer,South,California,Furniture,Furnishings,Furnishings Product 24,1,214.71,27.47
+ORD-0197,2024-09-07,Customer 158,Consumer,Central,California,Technology,Phones,Phones Product 25,1,151.47,-7.05
+ORD-0198,2024-03-27,Customer 043,Consumer,West,Illinois,Technology,Machines,Machines Product 18,8,1158.26,134.01
+ORD-0199,2024-09-04,Customer 045,Home Office,South,New York,Office Supplies,Labels,Labels Product 16,7,1458.34,122.1
+ORD-0200,2025-12-03,Customer 130,Home Office,South,Florida,Furniture,Tables,Tables Product 11,1,257.66,107.3
+ORD-0201,2024-09-24,Customer 017,Home Office,West,California,Office Supplies,Storage,Storage Product 09,2,240.33,31.3
+ORD-0202,2025-10-25,Customer 160,Home Office,West,Texas,Technology,Machines,Machines Product 11,4,359.84,36.96
+ORD-0203,2024-12-27,Customer 005,Home Office,Central,New York,Office Supplies,Binders,Binders Product 17,8,543.06,3.77
+ORD-0204,2025-05-25,Customer 156,Consumer,East,Florida,Office Supplies,Binders,Binders Product 29,7,114.82,12.98
+ORD-0205,2024-11-29,Customer 156,Consumer,Central,New York,Furniture,Tables,Tables Product 07,5,1054.65,159.69
+ORD-0206,2024-07-13,Customer 042,Consumer,South,Florida,Office Supplies,Binders,Binders Product 22,7,107.75,-0.58
+ORD-0207,2025-07-11,Customer 086,Corporate,Central,New York,Office Supplies,Binders,Binders Product 07,1,130.27,21.0
+ORD-0208,2025-12-08,Customer 105,Consumer,South,Texas,Technology,Copiers,Copiers Product 28,8,370.88,3.14
+ORD-0209,2024-07-11,Customer 039,Consumer,West,Florida,Technology,Copiers,Copiers Product 03,3,97.44,-3.68
+ORD-0210,2025-07-22,Customer 149,Consumer,East,California,Technology,Phones,Phones Product 19,5,829.13,115.08
+ORD-0211,2024-07-09,Customer 129,Corporate,Central,Texas,Technology,Accessories,Accessories Product 15,8,1037.53,248.75
+ORD-0212,2025-06-07,Customer 028,Consumer,South,Washington,Furniture,Tables,Tables Product 10,4,300.03,57.24
+ORD-0213,2025-07-29,Customer 138,Consumer,South,Florida,Office Supplies,Storage,Storage Product 21,8,733.48,173.94
+ORD-0214,2024-11-24,Customer 053,Corporate,West,Florida,Technology,Phones,Phones Product 19,2,317.53,106.43
+ORD-0215,2025-06-21,Customer 122,Corporate,East,Ohio,Office Supplies,Labels,Labels Product 14,5,968.32,3.04
+ORD-0216,2024-07-17,Customer 080,Consumer,East,California,Office Supplies,Binders,Binders Product 23,3,630.21,47.79
+ORD-0217,2024-02-27,Customer 168,Corporate,West,Washington,Office Supplies,Storage,Storage Product 19,6,850.64,132.09
+ORD-0218,2024-03-11,Customer 087,Consumer,East,Illinois,Technology,Phones,Phones Product 15,6,1552.19,329.89
+ORD-0219,2024-11-22,Customer 040,Consumer,West,Washington,Technology,Machines,Machines Product 13,4,135.56,17.49
+ORD-0220,2025-10-20,Customer 103,Consumer,Central,Georgia,Technology,Machines,Machines Product 06,2,99.93,6.23
+ORD-0221,2024-04-03,Customer 075,Corporate,West,Texas,Office Supplies,Paper,Paper Product 28,3,643.87,-64.72
+ORD-0222,2024-11-28,Customer 180,Home Office,South,New York,Office Supplies,Paper,Paper Product 08,3,206.74,33.67
+ORD-0223,2025-05-28,Customer 179,Home Office,Central,Washington,Furniture,Bookcases,Bookcases Product 26,1,151.28,14.93
+ORD-0224,2024-05-27,Customer 150,Corporate,East,Texas,Technology,Accessories,Accessories Product 30,6,542.83,126.62
+ORD-0225,2025-06-10,Customer 049,Corporate,South,California,Technology,Copiers,Copiers Product 17,8,762.17,137.0
+ORD-0226,2024-08-11,Customer 135,Consumer,Central,Illinois,Office Supplies,Storage,Storage Product 04,6,592.35,35.26
+ORD-0227,2025-08-13,Customer 042,Consumer,South,Texas,Furniture,Bookcases,Bookcases Product 01,1,214.54,-0.9
+ORD-0228,2025-02-26,Customer 050,Corporate,East,Georgia,Office Supplies,Paper,Paper Product 18,8,205.32,38.4
+ORD-0229,2025-02-03,Customer 110,Consumer,South,Florida,Furniture,Chairs,Chairs Product 03,5,644.78,-0.1
+ORD-0230,2024-05-09,Customer 033,Consumer,South,Washington,Technology,Machines,Machines Product 05,5,1269.31,108.53
+ORD-0231,2024-12-04,Customer 108,Corporate,Central,Illinois,Furniture,Furnishings,Furnishings Product 10,2,534.51,-47.79
+ORD-0232,2025-09-17,Customer 009,Consumer,West,New York,Office Supplies,Labels,Labels Product 01,6,622.81,46.82
+ORD-0233,2024-01-15,Customer 140,Corporate,Central,California,Office Supplies,Storage,Storage Product 04,6,1370.77,267.5
+ORD-0234,2025-07-07,Customer 008,Consumer,Central,Texas,Office Supplies,Storage,Storage Product 13,2,137.63,-7.72
+ORD-0235,2024-12-25,Customer 037,Home Office,South,New York,Furniture,Chairs,Chairs Product 28,4,1043.38,119.36
+ORD-0236,2025-06-09,Customer 175,Corporate,East,Texas,Technology,Machines,Machines Product 17,6,1526.43,55.48
+ORD-0237,2025-04-29,Customer 111,Corporate,South,Illinois,Furniture,Chairs,Chairs Product 05,8,971.94,245.94
+ORD-0238,2024-11-11,Customer 153,Corporate,East,Illinois,Technology,Machines,Machines Product 10,2,273.02,33.69
+ORD-0239,2024-08-13,Customer 032,Consumer,Central,Illinois,Technology,Phones,Phones Product 29,8,541.81,44.19
+ORD-0240,2025-04-02,Customer 069,Home Office,East,Illinois,Technology,Phones,Phones Product 19,6,1438.01,70.07
+ORD-0241,2024-04-12,Customer 178,Corporate,West,Washington,Technology,Phones,Phones Product 21,6,293.78,-25.37
+ORD-0242,2025-03-02,Customer 136,Consumer,East,California,Office Supplies,Binders,Binders Product 26,7,598.87,-49.81
+ORD-0243,2024-03-10,Customer 172,Consumer,South,New York,Office Supplies,Binders,Binders Product 27,7,1295.11,77.28
+ORD-0244,2025-04-19,Customer 124,Consumer,East,Florida,Office Supplies,Binders,Binders Product 05,2,41.77,6.62
+ORD-0245,2025-04-03,Customer 051,Corporate,West,New York,Office Supplies,Storage,Storage Product 12,3,50.15,16.73
+ORD-0246,2024-03-02,Customer 045,Consumer,East,Ohio,Office Supplies,Labels,Labels Product 25,4,528.72,79.56
+ORD-0247,2025-07-06,Customer 004,Corporate,Central,Ohio,Office Supplies,Labels,Labels Product 13,2,296.23,11.24
+ORD-0248,2024-10-30,Customer 005,Home Office,South,Georgia,Furniture,Chairs,Chairs Product 09,3,514.72,72.34
+ORD-0249,2025-07-28,Customer 177,Home Office,Central,Georgia,Technology,Machines,Machines Product 17,8,156.15,7.82
+ORD-0250,2024-01-31,Customer 003,Home Office,West,Illinois,Furniture,Furnishings,Furnishings Product 10,2,262.16,71.48
+ORD-0251,2024-05-11,Customer 024,Consumer,South,Georgia,Office Supplies,Paper,Paper Product 08,1,22.07,7.08
+ORD-0252,2024-12-26,Customer 168,Consumer,East,Georgia,Office Supplies,Paper,Paper Product 08,1,144.66,5.09
+ORD-0253,2024-05-17,Customer 051,Consumer,South,New York,Office Supplies,Storage,Storage Product 16,2,481.38,74.45
+ORD-0254,2024-08-28,Customer 006,Consumer,East,Washington,Technology,Phones,Phones Product 21,2,229.16,50.05
+ORD-0255,2025-04-27,Customer 064,Consumer,Central,Florida,Furniture,Bookcases,Bookcases Product 14,5,514.45,185.19
+ORD-0256,2024-04-15,Customer 039,Corporate,South,Washington,Office Supplies,Paper,Paper Product 02,3,758.47,-3.61
+ORD-0257,2025-05-09,Customer 135,Consumer,East,Georgia,Office Supplies,Storage,Storage Product 29,6,261.39,52.27
+ORD-0258,2024-03-16,Customer 179,Corporate,Central,California,Office Supplies,Paper,Paper Product 16,6,605.39,98.52
+ORD-0259,2024-05-07,Customer 003,Corporate,East,New York,Office Supplies,Labels,Labels Product 02,3,780.98,83.16
+ORD-0260,2025-03-04,Customer 006,Consumer,East,Georgia,Furniture,Furnishings,Furnishings Product 12,7,587.89,-14.31
+ORD-0261,2025-08-02,Customer 017,Consumer,West,New York,Office Supplies,Labels,Labels Product 23,3,44.57,-0.38
+ORD-0262,2024-05-04,Customer 096,Consumer,South,California,Technology,Accessories,Accessories Product 23,7,654.96,121.91
+ORD-0263,2024-08-06,Customer 139,Consumer,South,California,Technology,Accessories,Accessories Product 28,1,227.34,53.31
+ORD-0264,2025-11-06,Customer 017,Corporate,South,Washington,Furniture,Furnishings,Furnishings Product 24,1,186.49,41.52
+ORD-0265,2025-12-23,Customer 018,Home Office,Central,Ohio,Technology,Copiers,Copiers Product 02,3,249.15,44.06
+ORD-0266,2025-02-28,Customer 077,Consumer,West,Ohio,Office Supplies,Binders,Binders Product 27,7,1730.4,247.28
+ORD-0267,2024-11-22,Customer 076,Consumer,West,California,Office Supplies,Labels,Labels Product 05,1,78.01,9.88
+ORD-0268,2024-09-10,Customer 149,Consumer,Central,California,Office Supplies,Storage,Storage Product 24,4,311.31,127.81
+ORD-0269,2025-03-23,Customer 095,Consumer,South,New York,Technology,Machines,Machines Product 18,8,433.87,73.02
+ORD-0270,2025-03-07,Customer 102,Consumer,South,New York,Furniture,Chairs,Chairs Product 18,3,612.37,28.59
+ORD-0271,2024-08-03,Customer 047,Consumer,East,Florida,Technology,Phones,Phones Product 29,3,564.95,16.04
+ORD-0272,2024-01-17,Customer 106,Consumer,East,Florida,Technology,Accessories,Accessories Product 05,1,203.31,8.28
+ORD-0273,2024-04-20,Customer 158,Consumer,South,Georgia,Furniture,Bookcases,Bookcases Product 03,3,417.62,84.61
+ORD-0274,2025-11-30,Customer 057,Home Office,South,Washington,Furniture,Bookcases,Bookcases Product 13,3,313.81,0.22
+ORD-0275,2024-11-01,Customer 127,Consumer,South,California,Furniture,Bookcases,Bookcases Product 20,4,105.07,21.26
+ORD-0276,2024-12-18,Customer 171,Consumer,Central,Florida,Office Supplies,Storage,Storage Product 05,7,1481.17,195.63
+ORD-0277,2024-12-06,Customer 054,Corporate,West,Illinois,Office Supplies,Labels,Labels Product 08,4,97.97,0.99
+ORD-0278,2025-07-25,Customer 113,Consumer,East,Washington,Office Supplies,Paper,Paper Product 17,3,340.73,11.04
+ORD-0279,2024-02-17,Customer 174,Corporate,West,Georgia,Technology,Phones,Phones Product 24,3,449.94,33.86
+ORD-0280,2024-03-01,Customer 178,Corporate,West,Florida,Furniture,Bookcases,Bookcases Product 17,5,663.39,227.81
+ORD-0281,2024-07-20,Customer 131,Consumer,South,Georgia,Furniture,Bookcases,Bookcases Product 19,1,244.47,34.5
+ORD-0282,2024-12-21,Customer 007,Home Office,South,Texas,Technology,Machines,Machines Product 26,1,159.28,31.78
+ORD-0283,2025-05-04,Customer 062,Consumer,West,Washington,Office Supplies,Binders,Binders Product 03,8,1595.42,30.6
+ORD-0284,2024-12-24,Customer 053,Consumer,South,Illinois,Technology,Machines,Machines Product 19,3,817.21,27.2
+ORD-0285,2024-11-18,Customer 132,Consumer,West,Georgia,Office Supplies,Storage,Storage Product 22,1,19.74,2.44
+ORD-0286,2025-11-15,Customer 088,Consumer,South,Ohio,Technology,Accessories,Accessories Product 16,2,253.26,-3.01
+ORD-0287,2024-04-27,Customer 180,Home Office,Central,California,Office Supplies,Binders,Binders Product 06,5,147.09,21.56
+ORD-0288,2025-02-21,Customer 138,Consumer,West,Ohio,Office Supplies,Paper,Paper Product 01,1,142.99,10.77
+ORD-0289,2025-01-30,Customer 048,Consumer,West,California,Furniture,Chairs,Chairs Product 06,3,828.6,-19.36
+ORD-0290,2024-12-11,Customer 068,Corporate,West,Washington,Office Supplies,Binders,Binders Product 13,2,465.76,76.03
+ORD-0291,2025-08-12,Customer 103,Consumer,South,Washington,Office Supplies,Paper,Paper Product 03,5,134.03,24.61
+ORD-0292,2024-07-13,Customer 012,Corporate,West,California,Technology,Copiers,Copiers Product 03,1,242.61,9.7
+ORD-0293,2025-11-27,Customer 043,Home Office,East,New York,Furniture,Furnishings,Furnishings Product 24,6,942.78,164.35
+ORD-0294,2024-08-30,Customer 028,Home Office,Central,New York,Office Supplies,Paper,Paper Product 15,4,935.81,153.01
+ORD-0295,2025-02-01,Customer 048,Corporate,Central,New York,Technology,Phones,Phones Product 16,7,852.97,339.59
+ORD-0296,2025-01-15,Customer 046,Consumer,West,Ohio,Office Supplies,Binders,Binders Product 27,7,751.05,144.2
+ORD-0297,2025-09-12,Customer 153,Corporate,East,Illinois,Office Supplies,Storage,Storage Product 01,8,580.88,93.69
+ORD-0298,2024-11-16,Customer 009,Home Office,South,Ohio,Furniture,Tables,Tables Product 18,3,634.43,146.73
+ORD-0299,2024-07-26,Customer 108,Consumer,West,Florida,Technology,Copiers,Copiers Product 06,3,832.86,90.65
+ORD-0300,2024-01-16,Customer 143,Corporate,Central,Florida,Furniture,Tables,Tables Product 25,2,425.67,65.43
+ORD-0301,2024-09-22,Customer 060,Consumer,Central,Georgia,Furniture,Bookcases,Bookcases Product 30,7,1830.42,582.81
+ORD-0302,2025-08-26,Customer 020,Consumer,Central,Texas,Office Supplies,Paper,Paper Product 03,3,217.15,18.12
+ORD-0303,2024-01-08,Customer 138,Consumer,East,Georgia,Technology,Copiers,Copiers Product 22,7,240.56,21.03
+ORD-0304,2025-10-16,Customer 137,Corporate,Central,Georgia,Furniture,Chairs,Chairs Product 18,3,699.81,157.35
+ORD-0305,2025-01-31,Customer 106,Home Office,Central,Washington,Office Supplies,Labels,Labels Product 23,1,188.7,49.96
+ORD-0306,2024-04-12,Customer 098,Consumer,East,California,Technology,Accessories,Accessories Product 02,6,833.6,-7.65
+ORD-0307,2024-08-08,Customer 119,Corporate,Central,New York,Office Supplies,Labels,Labels Product 24,3,611.7,100.16
+ORD-0308,2025-02-08,Customer 019,Corporate,Central,Georgia,Office Supplies,Labels,Labels Product 27,7,576.09,50.38
+ORD-0309,2024-08-18,Customer 040,Corporate,East,Florida,Office Supplies,Binders,Binders Product 18,2,415.31,109.31
+ORD-0310,2024-03-20,Customer 156,Consumer,West,New York,Office Supplies,Binders,Binders Product 12,7,1433.2,138.03
+ORD-0311,2025-05-01,Customer 068,Consumer,East,Georgia,Furniture,Furnishings,Furnishings Product 08,2,529.61,67.78
+ORD-0312,2025-05-05,Customer 070,Corporate,West,Illinois,Furniture,Chairs,Chairs Product 04,7,1526.85,22.96
+ORD-0313,2024-03-27,Customer 010,Consumer,South,Washington,Office Supplies,Labels,Labels Product 16,2,518.28,71.74
+ORD-0314,2024-07-24,Customer 090,Corporate,East,Ohio,Office Supplies,Storage,Storage Product 29,6,103.29,7.75
+ORD-0315,2024-06-27,Customer 170,Consumer,West,Ohio,Technology,Machines,Machines Product 20,5,1314.41,106.12
+ORD-0316,2025-04-26,Customer 018,Consumer,West,New York,Office Supplies,Storage,Storage Product 05,3,213.91,-5.9
+ORD-0317,2025-06-17,Customer 030,Consumer,Central,Ohio,Furniture,Furnishings,Furnishings Product 19,3,483.67,101.3
+ORD-0318,2025-06-14,Customer 163,Home Office,East,Illinois,Technology,Accessories,Accessories Product 19,1,233.51,31.38
+ORD-0319,2025-11-16,Customer 173,Consumer,Central,Texas,Office Supplies,Storage,Storage Product 12,1,167.28,26.11
+ORD-0320,2025-07-15,Customer 079,Consumer,Central,California,Furniture,Furnishings,Furnishings Product 30,1,100.4,13.02
+ORD-0321,2024-08-22,Customer 098,Consumer,West,Ohio,Furniture,Bookcases,Bookcases Product 29,5,719.02,82.94
+ORD-0322,2024-03-19,Customer 048,Consumer,Central,Ohio,Office Supplies,Storage,Storage Product 19,2,268.26,50.47
+ORD-0323,2025-03-24,Customer 109,Consumer,Central,Washington,Office Supplies,Paper,Paper Product 03,6,694.38,40.15
+ORD-0324,2025-10-30,Customer 101,Consumer,South,New York,Office Supplies,Paper,Paper Product 17,6,1273.65,385.05
+ORD-0325,2025-12-12,Customer 023,Home Office,Central,New York,Office Supplies,Binders,Binders Product 26,8,2079.37,216.97
+ORD-0326,2024-06-17,Customer 081,Consumer,East,Texas,Furniture,Bookcases,Bookcases Product 14,5,494.73,32.14
+ORD-0327,2024-06-21,Customer 118,Home Office,South,Washington,Office Supplies,Labels,Labels Product 28,7,292.88,7.5
+ORD-0328,2024-01-28,Customer 172,Home Office,West,Illinois,Furniture,Tables,Tables Product 14,5,599.24,54.85
+ORD-0329,2024-04-13,Customer 111,Consumer,East,California,Technology,Accessories,Accessories Product 11,4,285.02,54.15
+ORD-0330,2025-02-09,Customer 140,Consumer,South,New York,Technology,Copiers,Copiers Product 06,3,245.25,-29.9
+ORD-0331,2025-02-03,Customer 158,Home Office,South,Illinois,Technology,Machines,Machines Product 28,3,807.03,267.84
+ORD-0332,2024-09-27,Customer 062,Corporate,West,Georgia,Office Supplies,Paper,Paper Product 03,3,259.46,104.5
+ORD-0333,2024-08-14,Customer 094,Corporate,South,Illinois,Office Supplies,Labels,Labels Product 07,6,747.46,10.72
+ORD-0334,2025-08-28,Customer 137,Corporate,East,New York,Technology,Accessories,Accessories Product 09,7,1150.55,213.11
+ORD-0335,2024-12-01,Customer 120,Corporate,Central,Texas,Technology,Accessories,Accessories Product 13,1,238.21,92.67
+ORD-0336,2025-08-13,Customer 167,Consumer,Central,Illinois,Technology,Accessories,Accessories Product 04,8,922.27,-91.91
+ORD-0337,2025-12-04,Customer 071,Consumer,South,Illinois,Furniture,Tables,Tables Product 25,8,599.25,13.36
+ORD-0338,2024-08-19,Customer 085,Corporate,East,New York,Technology,Machines,Machines Product 12,4,700.34,40.37
+ORD-0339,2024-05-27,Customer 085,Consumer,Central,California,Office Supplies,Binders,Binders Product 11,1,230.45,75.79
+ORD-0340,2025-11-26,Customer 105,Consumer,South,New York,Technology,Machines,Machines Product 08,1,85.6,25.03
+ORD-0341,2025-04-08,Customer 171,Consumer,West,Texas,Office Supplies,Paper,Paper Product 30,2,223.43,29.19
+ORD-0342,2024-07-31,Customer 006,Corporate,East,Ohio,Technology,Phones,Phones Product 21,5,574.89,120.56
+ORD-0343,2025-03-29,Customer 128,Corporate,West,New York,Office Supplies,Paper,Paper Product 07,5,677.03,75.31
+ORD-0344,2025-01-10,Customer 045,Home Office,Central,California,Furniture,Bookcases,Bookcases Product 26,1,75.91,11.35
+ORD-0345,2025-10-23,Customer 003,Home Office,Central,Georgia,Furniture,Tables,Tables Product 25,4,637.46,69.11
+ORD-0346,2024-07-05,Customer 134,Consumer,West,Texas,Office Supplies,Storage,Storage Product 12,3,664.32,95.83
+ORD-0347,2025-12-24,Customer 100,Consumer,East,Illinois,Technology,Copiers,Copiers Product 14,2,197.75,14.69
+ORD-0348,2025-11-14,Customer 104,Corporate,Central,Illinois,Furniture,Chairs,Chairs Product 06,1,33.33,6.15
+ORD-0349,2024-05-11,Customer 038,Corporate,West,Georgia,Technology,Copiers,Copiers Product 01,2,117.54,-9.49
+ORD-0350,2024-04-30,Customer 015,Home Office,Central,Georgia,Furniture,Chairs,Chairs Product 27,1,247.93,21.35
+ORD-0351,2025-01-24,Customer 118,Corporate,Central,Illinois,Office Supplies,Storage,Storage Product 10,4,1031.99,240.31
+ORD-0352,2024-02-02,Customer 122,Consumer,South,New York,Furniture,Bookcases,Bookcases Product 05,1,236.78,-50.52
+ORD-0353,2024-08-06,Customer 136,Consumer,South,Illinois,Technology,Phones,Phones Product 16,2,208.97,23.62
+ORD-0354,2024-11-13,Customer 019,Consumer,East,New York,Furniture,Bookcases,Bookcases Product 07,7,1270.35,361.78
+ORD-0355,2025-12-08,Customer 169,Corporate,Central,Washington,Office Supplies,Paper,Paper Product 03,5,564.16,197.99
+ORD-0356,2025-12-25,Customer 105,Home Office,South,Illinois,Technology,Phones,Phones Product 21,1,178.48,14.58
+ORD-0357,2024-04-20,Customer 012,Consumer,South,New York,Technology,Accessories,Accessories Product 08,5,850.37,25.7
+ORD-0358,2025-10-12,Customer 030,Consumer,Central,Florida,Office Supplies,Storage,Storage Product 02,8,161.84,35.6
+ORD-0359,2024-03-07,Customer 108,Consumer,Central,Ohio,Furniture,Tables,Tables Product 09,7,883.49,182.57
+ORD-0360,2025-06-30,Customer 177,Home Office,East,Texas,Office Supplies,Storage,Storage Product 07,8,1672.23,395.81
+ORD-0361,2025-09-09,Customer 082,Consumer,Central,Ohio,Technology,Machines,Machines Product 21,7,937.17,230.66
+ORD-0362,2025-10-12,Customer 067,Consumer,Central,Florida,Office Supplies,Labels,Labels Product 13,5,102.1,7.59
+ORD-0363,2024-06-12,Customer 106,Consumer,East,California,Office Supplies,Labels,Labels Product 24,3,213.76,37.66
+ORD-0364,2025-10-14,Customer 147,Consumer,West,New York,Office Supplies,Storage,Storage Product 29,3,285.8,33.43
+ORD-0365,2024-03-25,Customer 083,Corporate,West,Texas,Office Supplies,Labels,Labels Product 10,1,120.72,11.96
+ORD-0366,2025-01-13,Customer 074,Consumer,West,Texas,Furniture,Tables,Tables Product 02,7,1116.4,30.52
+ORD-0367,2024-12-08,Customer 045,Consumer,West,California,Office Supplies,Labels,Labels Product 09,4,160.91,8.67
+ORD-0368,2024-08-18,Customer 030,Consumer,Central,New York,Office Supplies,Binders,Binders Product 10,1,33.45,7.48
+ORD-0369,2024-01-17,Customer 170,Consumer,East,Texas,Office Supplies,Binders,Binders Product 05,4,149.84,19.64
+ORD-0370,2025-07-17,Customer 178,Corporate,Central,Florida,Technology,Machines,Machines Product 07,5,160.28,39.7
+ORD-0371,2024-09-01,Customer 168,Consumer,West,Florida,Office Supplies,Storage,Storage Product 12,4,194.36,53.17
+ORD-0372,2025-04-28,Customer 167,Consumer,South,Ohio,Office Supplies,Binders,Binders Product 05,4,649.78,2.97
+ORD-0373,2024-10-26,Customer 028,Consumer,Central,Georgia,Office Supplies,Paper,Paper Product 02,3,223.2,65.67
+ORD-0374,2024-09-29,Customer 029,Consumer,South,Texas,Office Supplies,Labels,Labels Product 18,7,1339.57,31.11
+ORD-0375,2025-10-08,Customer 126,Consumer,Central,Georgia,Office Supplies,Binders,Binders Product 17,3,508.94,97.32
+ORD-0376,2024-03-09,Customer 058,Consumer,Central,Washington,Technology,Copiers,Copiers Product 01,6,188.17,-18.33
+ORD-0377,2025-06-21,Customer 031,Corporate,East,Texas,Technology,Copiers,Copiers Product 10,8,681.12,113.52
+ORD-0378,2025-06-29,Customer 028,Home Office,South,Florida,Technology,Phones,Phones Product 28,8,1754.07,257.85
+ORD-0379,2024-10-04,Customer 003,Consumer,West,Texas,Office Supplies,Paper,Paper Product 24,5,377.21,20.15
+ORD-0380,2024-07-10,Customer 047,Corporate,East,Ohio,Technology,Copiers,Copiers Product 09,1,155.68,35.34
+ORD-0381,2024-01-04,Customer 118,Consumer,East,Georgia,Office Supplies,Labels,Labels Product 16,2,85.73,22.9
+ORD-0382,2025-11-14,Customer 129,Corporate,Central,Ohio,Technology,Phones,Phones Product 09,2,492.05,-68.0
+ORD-0383,2025-11-22,Customer 044,Consumer,Central,Georgia,Furniture,Bookcases,Bookcases Product 05,6,147.07,6.38
+ORD-0384,2024-06-24,Customer 056,Home Office,South,California,Office Supplies,Storage,Storage Product 15,2,314.63,51.35
+ORD-0385,2024-01-24,Customer 018,Home Office,East,Florida,Office Supplies,Paper,Paper Product 08,7,1634.84,64.37
+ORD-0386,2024-03-30,Customer 107,Corporate,East,Ohio,Technology,Phones,Phones Product 23,6,228.74,64.46
+ORD-0387,2024-02-19,Customer 126,Corporate,South,Ohio,Office Supplies,Binders,Binders Product 29,4,335.12,72.76
+ORD-0388,2025-08-29,Customer 071,Consumer,West,California,Furniture,Bookcases,Bookcases Product 18,4,839.66,-105.28
+ORD-0389,2025-10-13,Customer 155,Consumer,East,Florida,Office Supplies,Binders,Binders Product 24,7,1203.0,152.43
+ORD-0390,2024-04-21,Customer 178,Consumer,West,Georgia,Furniture,Tables,Tables Product 01,2,400.12,149.55
+ORD-0391,2025-06-29,Customer 167,Consumer,Central,Florida,Furniture,Bookcases,Bookcases Product 23,2,432.01,72.65
+ORD-0392,2024-05-10,Customer 166,Corporate,West,Florida,Technology,Phones,Phones Product 03,6,453.84,54.11
+ORD-0393,2024-09-25,Customer 090,Corporate,South,Ohio,Office Supplies,Paper,Paper Product 07,7,1231.43,191.2
+ORD-0394,2025-03-13,Customer 045,Consumer,Central,California,Furniture,Chairs,Chairs Product 14,2,496.25,206.85
+ORD-0395,2025-06-09,Customer 081,Corporate,East,California,Office Supplies,Storage,Storage Product 25,1,12.42,3.48
+ORD-0396,2025-09-30,Customer 061,Home Office,South,Ohio,Technology,Phones,Phones Product 09,6,1045.08,268.84
+ORD-0397,2024-02-02,Customer 141,Corporate,East,Georgia,Furniture,Chairs,Chairs Product 07,3,644.94,160.25
+ORD-0398,2024-05-23,Customer 158,Home Office,Central,Florida,Office Supplies,Storage,Storage Product 29,4,1028.67,-118.67
+ORD-0399,2024-07-23,Customer 071,Consumer,East,Georgia,Office Supplies,Labels,Labels Product 29,3,234.27,15.14
+ORD-0400,2024-08-14,Customer 116,Corporate,South,Washington,Furniture,Chairs,Chairs Product 20,3,575.63,-10.1
+ORD-0401,2025-12-29,Customer 046,Consumer,South,California,Furniture,Chairs,Chairs Product 14,6,1208.62,146.68
+ORD-0402,2025-07-21,Customer 049,Corporate,East,Georgia,Office Supplies,Paper,Paper Product 10,7,575.48,108.33
+ORD-0403,2024-08-21,Customer 035,Consumer,West,Illinois,Office Supplies,Labels,Labels Product 21,6,932.12,112.7
+ORD-0404,2025-12-10,Customer 018,Home Office,West,Illinois,Technology,Phones,Phones Product 23,5,98.42,26.71
+ORD-0405,2024-12-30,Customer 068,Corporate,East,Florida,Technology,Machines,Machines Product 30,1,90.51,16.49
+ORD-0406,2024-12-31,Customer 133,Corporate,South,New York,Furniture,Tables,Tables Product 06,1,201.59,56.87
+ORD-0407,2024-11-12,Customer 023,Consumer,Central,California,Furniture,Chairs,Chairs Product 03,7,410.41,-1.25
+ORD-0408,2024-04-15,Customer 177,Consumer,South,California,Furniture,Furnishings,Furnishings Product 22,7,1892.15,280.96
+ORD-0409,2025-11-13,Customer 034,Consumer,Central,New York,Office Supplies,Paper,Paper Product 30,1,28.85,-0.17
+ORD-0410,2024-01-11,Customer 123,Home Office,Central,Washington,Office Supplies,Paper,Paper Product 11,4,75.72,16.94
+ORD-0411,2024-05-07,Customer 047,Home Office,Central,California,Furniture,Chairs,Chairs Product 02,7,991.84,32.18
+ORD-0412,2024-06-16,Customer 026,Home Office,Central,Illinois,Furniture,Furnishings,Furnishings Product 01,2,172.85,8.64
+ORD-0413,2024-07-22,Customer 070,Corporate,Central,Illinois,Office Supplies,Binders,Binders Product 05,7,1112.74,217.58
+ORD-0414,2024-04-06,Customer 166,Home Office,South,Ohio,Technology,Machines,Machines Product 13,7,1292.44,271.68
+ORD-0415,2024-01-14,Customer 018,Consumer,East,Georgia,Furniture,Chairs,Chairs Product 24,8,829.3,213.86
+ORD-0416,2025-05-09,Customer 064,Corporate,East,California,Office Supplies,Storage,Storage Product 10,3,34.6,5.56
+ORD-0417,2025-12-08,Customer 126,Corporate,South,Georgia,Furniture,Bookcases,Bookcases Product 21,3,137.43,22.33
+ORD-0418,2024-03-29,Customer 080,Consumer,Central,New York,Furniture,Tables,Tables Product 03,2,77.0,7.58
+ORD-0419,2024-08-04,Customer 052,Home Office,East,Washington,Furniture,Chairs,Chairs Product 27,2,209.23,11.01
+ORD-0420,2025-01-04,Customer 021,Consumer,South,New York,Office Supplies,Storage,Storage Product 25,2,318.58,67.74
+ORD-0421,2025-11-08,Customer 100,Home Office,West,Washington,Technology,Accessories,Accessories Product 02,5,408.45,83.84
+ORD-0422,2025-05-21,Customer 102,Consumer,East,Texas,Technology,Phones,Phones Product 21,3,59.07,-2.02
+ORD-0423,2025-07-13,Customer 042,Consumer,West,New York,Furniture,Chairs,Chairs Product 29,1,59.35,8.33
+ORD-0424,2025-02-28,Customer 116,Corporate,South,Illinois,Furniture,Furnishings,Furnishings Product 25,2,402.2,32.1
+ORD-0425,2024-10-31,Customer 019,Consumer,Central,California,Office Supplies,Binders,Binders Product 09,8,1510.26,283.27
+ORD-0426,2024-05-25,Customer 114,Corporate,East,Texas,Furniture,Chairs,Chairs Product 14,1,122.53,0.86
+ORD-0427,2025-09-22,Customer 089,Corporate,Central,New York,Office Supplies,Storage,Storage Product 23,5,702.3,211.56
+ORD-0428,2025-08-10,Customer 170,Consumer,West,Ohio,Office Supplies,Labels,Labels Product 30,2,189.63,23.22
+ORD-0429,2024-01-19,Customer 005,Consumer,East,California,Technology,Accessories,Accessories Product 29,2,342.19,0.33
+ORD-0430,2025-06-06,Customer 053,Corporate,Central,Ohio,Technology,Machines,Machines Product 04,4,101.6,-0.83
+ORD-0431,2024-03-02,Customer 079,Consumer,West,Illinois,Furniture,Furnishings,Furnishings Product 19,8,1603.91,46.1
+ORD-0432,2025-06-23,Customer 092,Home Office,West,Florida,Technology,Copiers,Copiers Product 09,8,549.33,135.1
+ORD-0433,2025-08-25,Customer 064,Consumer,East,Ohio,Furniture,Chairs,Chairs Product 09,2,301.42,43.07
+ORD-0434,2024-04-05,Customer 029,Home Office,West,Florida,Office Supplies,Paper,Paper Product 21,3,108.46,13.59
+ORD-0435,2024-11-12,Customer 071,Corporate,Central,Georgia,Technology,Phones,Phones Product 02,3,50.82,-5.08
+ORD-0436,2024-03-31,Customer 101,Consumer,West,Texas,Office Supplies,Paper,Paper Product 21,5,693.63,154.15
+ORD-0437,2025-02-18,Customer 108,Corporate,West,Illinois,Office Supplies,Paper,Paper Product 21,7,655.19,53.24
+ORD-0438,2025-11-08,Customer 161,Consumer,East,California,Office Supplies,Binders,Binders Product 05,1,17.88,3.66
+ORD-0439,2024-02-29,Customer 165,Consumer,West,California,Office Supplies,Storage,Storage Product 09,6,790.44,191.86
+ORD-0440,2024-10-17,Customer 037,Corporate,South,Georgia,Technology,Accessories,Accessories Product 29,5,971.94,74.58
+ORD-0441,2025-12-11,Customer 126,Consumer,West,Texas,Office Supplies,Paper,Paper Product 23,4,1091.83,120.75
+ORD-0442,2024-08-07,Customer 125,Consumer,East,Illinois,Technology,Copiers,Copiers Product 26,1,184.25,41.17
+ORD-0443,2024-04-06,Customer 147,Home Office,South,Georgia,Office Supplies,Binders,Binders Product 16,7,1038.27,137.34
+ORD-0444,2024-12-22,Customer 093,Consumer,Central,Illinois,Furniture,Furnishings,Furnishings Product 07,5,113.96,21.49
+ORD-0445,2025-01-06,Customer 154,Consumer,South,New York,Office Supplies,Paper,Paper Product 20,1,242.13,-11.18
+ORD-0446,2025-04-28,Customer 016,Corporate,East,Florida,Office Supplies,Binders,Binders Product 25,6,1481.67,267.35
+ORD-0447,2024-08-17,Customer 045,Home Office,Central,Georgia,Office Supplies,Paper,Paper Product 10,4,114.63,7.69
+ORD-0448,2025-11-28,Customer 048,Corporate,East,Georgia,Office Supplies,Binders,Binders Product 11,3,177.29,33.38
+ORD-0449,2025-01-15,Customer 137,Corporate,West,California,Technology,Phones,Phones Product 21,6,583.46,-31.71
+ORD-0450,2024-07-28,Customer 179,Consumer,East,Texas,Office Supplies,Storage,Storage Product 28,2,441.56,6.27
+ORD-0451,2025-12-02,Customer 143,Consumer,South,Washington,Furniture,Chairs,Chairs Product 23,4,39.31,7.12
+ORD-0452,2025-11-06,Customer 056,Consumer,Central,Illinois,Technology,Phones,Phones Product 14,4,1083.84,37.41
+ORD-0453,2024-12-30,Customer 078,Corporate,West,Texas,Office Supplies,Binders,Binders Product 28,6,1397.2,98.75
+ORD-0454,2024-01-19,Customer 151,Corporate,West,Texas,Office Supplies,Binders,Binders Product 23,1,161.13,34.67
+ORD-0455,2025-03-11,Customer 090,Consumer,Central,Georgia,Office Supplies,Binders,Binders Product 26,5,840.05,105.14
+ORD-0456,2025-02-09,Customer 130,Corporate,East,Florida,Office Supplies,Binders,Binders Product 26,2,428.51,61.63
+ORD-0457,2024-04-18,Customer 117,Consumer,Central,Washington,Office Supplies,Labels,Labels Product 15,5,1016.72,12.8
+ORD-0458,2025-04-07,Customer 173,Consumer,Central,Texas,Technology,Machines,Machines Product 30,5,1001.88,-62.72
+ORD-0459,2025-09-05,Customer 031,Corporate,South,Illinois,Technology,Copiers,Copiers Product 16,7,1090.54,154.88
+ORD-0460,2024-03-18,Customer 092,Consumer,East,Georgia,Technology,Copiers,Copiers Product 05,7,879.15,230.97
+ORD-0461,2025-06-12,Customer 003,Consumer,West,Washington,Technology,Copiers,Copiers Product 22,8,1094.28,234.73
+ORD-0462,2024-04-12,Customer 028,Corporate,East,Washington,Technology,Machines,Machines Product 17,7,634.02,65.09
+ORD-0463,2025-06-30,Customer 085,Consumer,East,Texas,Technology,Accessories,Accessories Product 04,6,831.49,314.03
+ORD-0464,2024-11-01,Customer 062,Corporate,South,California,Technology,Accessories,Accessories Product 24,3,447.69,117.05
+ORD-0465,2024-01-05,Customer 093,Corporate,South,California,Office Supplies,Storage,Storage Product 28,4,805.64,106.51
+ORD-0466,2025-12-06,Customer 155,Corporate,South,Texas,Furniture,Tables,Tables Product 10,7,975.46,212.6
+ORD-0467,2024-05-01,Customer 081,Consumer,East,Texas,Technology,Copiers,Copiers Product 25,8,765.37,121.67
+ORD-0468,2025-03-11,Customer 138,Consumer,Central,Illinois,Furniture,Bookcases,Bookcases Product 22,1,223.43,22.52
+ORD-0469,2024-05-12,Customer 088,Consumer,South,Florida,Technology,Copiers,Copiers Product 25,1,219.99,40.42
+ORD-0470,2025-11-12,Customer 008,Consumer,South,Texas,Office Supplies,Paper,Paper Product 14,3,838.1,144.83
+ORD-0471,2025-06-22,Customer 040,Consumer,East,Illinois,Office Supplies,Binders,Binders Product 05,8,2099.76,283.13
+ORD-0472,2025-08-10,Customer 119,Consumer,East,California,Furniture,Bookcases,Bookcases Product 27,3,291.25,-15.97
+ORD-0473,2024-11-11,Customer 029,Consumer,Central,Illinois,Office Supplies,Storage,Storage Product 19,3,285.6,-8.65
+ORD-0474,2024-12-07,Customer 121,Home Office,West,Texas,Furniture,Bookcases,Bookcases Product 21,4,641.99,71.59
+ORD-0475,2025-04-08,Customer 174,Consumer,East,Florida,Office Supplies,Paper,Paper Product 18,7,1196.23,237.11
+ORD-0476,2025-07-26,Customer 145,Consumer,South,Washington,Furniture,Bookcases,Bookcases Product 01,3,460.05,48.13
+ORD-0477,2025-09-10,Customer 137,Consumer,East,New York,Technology,Machines,Machines Product 08,6,619.27,67.88
+ORD-0478,2024-01-14,Customer 056,Consumer,West,Ohio,Technology,Copiers,Copiers Product 03,8,506.05,109.86
+ORD-0479,2025-04-29,Customer 011,Home Office,West,Florida,Furniture,Furnishings,Furnishings Product 27,5,329.24,56.22
+ORD-0480,2024-03-20,Customer 039,Consumer,East,California,Office Supplies,Binders,Binders Product 18,3,128.93,15.81
+ORD-0481,2024-07-29,Customer 063,Consumer,Central,New York,Office Supplies,Labels,Labels Product 10,1,223.06,27.67
+ORD-0482,2025-08-28,Customer 133,Consumer,West,Washington,Office Supplies,Binders,Binders Product 15,1,54.51,3.35
+ORD-0483,2024-07-01,Customer 172,Consumer,East,Washington,Furniture,Furnishings,Furnishings Product 02,3,525.95,72.8
+ORD-0484,2025-08-04,Customer 136,Corporate,East,Illinois,Office Supplies,Storage,Storage Product 02,2,246.43,9.4
+ORD-0485,2024-12-03,Customer 044,Home Office,West,Illinois,Furniture,Chairs,Chairs Product 02,1,164.14,44.81
+ORD-0486,2024-06-18,Customer 080,Corporate,West,Texas,Furniture,Bookcases,Bookcases Product 23,7,1453.91,372.56
+ORD-0487,2024-08-31,Customer 150,Home Office,South,Ohio,Technology,Machines,Machines Product 29,8,1653.06,359.09
+ORD-0488,2025-01-22,Customer 154,Consumer,Central,Ohio,Office Supplies,Paper,Paper Product 24,6,751.98,218.35
+ORD-0489,2025-07-12,Customer 137,Corporate,East,Florida,Technology,Machines,Machines Product 18,1,262.67,25.51
+ORD-0490,2025-03-18,Customer 046,Home Office,East,Ohio,Office Supplies,Labels,Labels Product 14,2,410.26,65.97
+ORD-0491,2025-11-12,Customer 092,Home Office,East,Texas,Furniture,Tables,Tables Product 08,7,227.62,4.82
+ORD-0492,2025-09-25,Customer 016,Consumer,West,Texas,Technology,Copiers,Copiers Product 23,7,1029.96,-61.63
+ORD-0493,2025-07-03,Customer 051,Consumer,West,Texas,Office Supplies,Binders,Binders Product 30,3,781.12,154.71
+ORD-0494,2025-03-16,Customer 011,Consumer,East,Texas,Office Supplies,Binders,Binders Product 11,7,1560.22,217.75
+ORD-0495,2024-07-30,Customer 174,Home Office,Central,Florida,Office Supplies,Binders,Binders Product 24,3,579.44,-9.0
+ORD-0496,2024-10-28,Customer 137,Consumer,Central,Florida,Office Supplies,Binders,Binders Product 26,7,1887.33,-54.12
+ORD-0497,2024-03-27,Customer 168,Corporate,East,Georgia,Technology,Accessories,Accessories Product 11,6,1615.09,200.18
+ORD-0498,2024-09-30,Customer 005,Consumer,East,California,Office Supplies,Paper,Paper Product 20,1,49.76,10.03
+ORD-0499,2025-11-07,Customer 050,Consumer,South,California,Office Supplies,Binders,Binders Product 10,1,12.24,0.44
+ORD-0500,2024-11-06,Customer 120,Consumer,East,New York,Furniture,Tables,Tables Product 24,4,716.99,153.13
+ORD-0501,2024-03-24,Customer 012,Corporate,East,Georgia,Office Supplies,Labels,Labels Product 13,2,250.4,41.03
+ORD-0502,2025-04-20,Customer 139,Home Office,Central,Illinois,Furniture,Chairs,Chairs Product 01,6,1072.49,82.0
+ORD-0503,2025-12-03,Customer 060,Consumer,Central,Illinois,Technology,Accessories,Accessories Product 15,2,524.97,-39.38
+ORD-0504,2025-09-25,Customer 053,Consumer,West,Georgia,Office Supplies,Labels,Labels Product 02,3,382.92,109.49
+ORD-0505,2024-07-19,Customer 116,Corporate,West,New York,Technology,Accessories,Accessories Product 22,7,1298.6,137.83
+ORD-0506,2024-11-27,Customer 077,Consumer,East,Ohio,Office Supplies,Storage,Storage Product 12,5,417.67,83.88
+ORD-0507,2025-01-22,Customer 079,Corporate,East,California,Office Supplies,Binders,Binders Product 15,2,400.2,30.92
+ORD-0508,2024-06-29,Customer 171,Consumer,Central,California,Furniture,Furnishings,Furnishings Product 08,2,192.32,35.62
+ORD-0509,2024-07-15,Customer 037,Consumer,West,Illinois,Office Supplies,Storage,Storage Product 30,7,268.34,93.65
+ORD-0510,2024-06-21,Customer 004,Home Office,East,Illinois,Office Supplies,Paper,Paper Product 28,2,243.71,76.98
+ORD-0511,2025-12-27,Customer 008,Home Office,West,Ohio,Technology,Copiers,Copiers Product 28,2,552.87,1.85
+ORD-0512,2025-06-28,Customer 093,Corporate,East,Georgia,Furniture,Bookcases,Bookcases Product 19,4,601.21,149.07
+ORD-0513,2025-09-05,Customer 035,Consumer,West,Ohio,Office Supplies,Paper,Paper Product 22,5,234.96,21.95
+ORD-0514,2025-08-19,Customer 147,Corporate,West,Washington,Office Supplies,Paper,Paper Product 25,1,247.7,37.65
+ORD-0515,2025-12-01,Customer 070,Home Office,West,Florida,Office Supplies,Paper,Paper Product 16,3,347.06,31.41
+ORD-0516,2024-03-17,Customer 040,Consumer,Central,New York,Office Supplies,Binders,Binders Product 28,4,975.12,377.58
+ORD-0517,2025-10-05,Customer 150,Corporate,Central,Washington,Furniture,Tables,Tables Product 16,6,274.61,25.2
+ORD-0518,2024-02-18,Customer 090,Consumer,Central,New York,Office Supplies,Paper,Paper Product 20,5,398.43,-59.8
+ORD-0519,2024-12-13,Customer 034,Consumer,East,Ohio,Office Supplies,Labels,Labels Product 06,8,479.37,-15.56
+ORD-0520,2025-03-09,Customer 158,Consumer,East,New York,Technology,Accessories,Accessories Product 29,7,618.3,109.67
+ORD-0521,2024-09-18,Customer 107,Consumer,Central,Washington,Technology,Copiers,Copiers Product 04,1,277.03,49.89
+ORD-0522,2024-04-16,Customer 126,Consumer,West,New York,Office Supplies,Binders,Binders Product 03,2,164.97,-2.55
+ORD-0523,2024-05-20,Customer 026,Consumer,East,Georgia,Office Supplies,Storage,Storage Product 16,1,267.45,44.28
+ORD-0524,2025-08-25,Customer 010,Consumer,East,Georgia,Furniture,Bookcases,Bookcases Product 20,8,367.33,4.51
+ORD-0525,2024-08-20,Customer 043,Corporate,West,Florida,Furniture,Bookcases,Bookcases Product 07,2,218.41,0.71
+ORD-0526,2024-08-14,Customer 177,Home Office,South,Ohio,Office Supplies,Paper,Paper Product 10,8,984.64,203.9
+ORD-0527,2025-11-05,Customer 082,Consumer,East,Washington,Furniture,Chairs,Chairs Product 22,7,702.72,2.99
+ORD-0528,2024-04-15,Customer 097,Consumer,South,Ohio,Office Supplies,Labels,Labels Product 05,3,174.26,-24.12
+ORD-0529,2025-10-30,Customer 032,Consumer,Central,Florida,Furniture,Chairs,Chairs Product 17,8,2087.18,192.16
+ORD-0530,2025-11-03,Customer 016,Consumer,West,Georgia,Office Supplies,Storage,Storage Product 06,8,1633.48,-68.78
+ORD-0531,2025-03-12,Customer 171,Corporate,South,Illinois,Office Supplies,Binders,Binders Product 15,3,556.0,86.2
+ORD-0532,2024-04-30,Customer 116,Consumer,Central,Washington,Technology,Accessories,Accessories Product 10,7,1095.85,32.29
+ORD-0533,2024-04-23,Customer 080,Home Office,West,Washington,Technology,Machines,Machines Product 28,8,1703.62,213.27
+ORD-0534,2024-07-26,Customer 048,Consumer,West,Florida,Office Supplies,Storage,Storage Product 29,3,323.25,-35.67
+ORD-0535,2025-02-25,Customer 150,Consumer,Central,New York,Office Supplies,Paper,Paper Product 29,6,1434.64,275.51
+ORD-0536,2024-04-22,Customer 127,Home Office,South,Texas,Office Supplies,Binders,Binders Product 04,6,311.65,1.82
+ORD-0537,2024-11-28,Customer 164,Corporate,West,Florida,Technology,Machines,Machines Product 20,7,400.64,67.12
+ORD-0538,2024-03-25,Customer 074,Consumer,East,California,Office Supplies,Labels,Labels Product 05,7,1292.09,-44.1
+ORD-0539,2025-01-29,Customer 132,Consumer,West,Georgia,Office Supplies,Paper,Paper Product 28,3,276.68,45.38
+ORD-0540,2024-01-16,Customer 033,Consumer,Central,Illinois,Office Supplies,Paper,Paper Product 26,6,212.75,21.38
+ORD-0541,2025-06-01,Customer 107,Consumer,East,Illinois,Furniture,Chairs,Chairs Product 28,2,354.26,106.84
+ORD-0542,2024-02-10,Customer 056,Corporate,Central,Georgia,Office Supplies,Storage,Storage Product 22,4,1019.27,163.87
+ORD-0543,2024-05-22,Customer 058,Consumer,South,Illinois,Technology,Machines,Machines Product 16,3,699.44,63.99
+ORD-0544,2024-05-07,Customer 156,Corporate,West,Washington,Technology,Accessories,Accessories Product 29,3,283.48,4.03
+ORD-0545,2025-08-29,Customer 180,Consumer,South,Ohio,Technology,Machines,Machines Product 15,4,197.99,39.69
+ORD-0546,2024-02-08,Customer 113,Corporate,South,Texas,Technology,Machines,Machines Product 16,7,869.83,94.94
+ORD-0547,2024-11-09,Customer 128,Home Office,Central,California,Furniture,Chairs,Chairs Product 16,7,1571.03,173.08
+ORD-0548,2025-03-07,Customer 046,Consumer,West,Ohio,Furniture,Chairs,Chairs Product 14,4,65.99,4.29
+ORD-0549,2025-01-11,Customer 079,Corporate,East,California,Office Supplies,Labels,Labels Product 01,3,410.77,82.42
+ORD-0550,2025-05-11,Customer 038,Consumer,East,Illinois,Technology,Phones,Phones Product 26,2,300.94,54.12
+ORD-0551,2025-08-09,Customer 004,Consumer,Central,Washington,Office Supplies,Paper,Paper Product 14,6,707.58,78.37
+ORD-0552,2024-10-14,Customer 054,Home Office,Central,New York,Technology,Phones,Phones Product 19,3,667.87,45.95
+ORD-0553,2025-08-27,Customer 131,Home Office,Central,New York,Technology,Copiers,Copiers Product 15,2,85.3,2.71
+ORD-0554,2024-08-20,Customer 025,Consumer,South,Texas,Technology,Copiers,Copiers Product 03,8,215.47,-2.63
+ORD-0555,2025-12-19,Customer 051,Home Office,Central,California,Technology,Copiers,Copiers Product 27,8,1193.65,236.1
+ORD-0556,2025-01-03,Customer 146,Consumer,East,California,Furniture,Furnishings,Furnishings Product 23,1,36.78,10.42
+ORD-0557,2025-06-21,Customer 081,Consumer,East,Texas,Technology,Phones,Phones Product 11,5,315.38,10.4
+ORD-0558,2025-09-30,Customer 034,Corporate,East,Texas,Office Supplies,Binders,Binders Product 30,1,192.68,41.99
+ORD-0559,2025-08-01,Customer 061,Consumer,East,Illinois,Office Supplies,Binders,Binders Product 27,6,297.39,31.03
+ORD-0560,2025-09-13,Customer 047,Corporate,East,Florida,Office Supplies,Labels,Labels Product 22,4,1094.11,62.26
+ORD-0561,2025-01-26,Customer 070,Consumer,East,Washington,Technology,Machines,Machines Product 20,4,976.55,102.21
+ORD-0562,2024-02-01,Customer 092,Consumer,South,Florida,Technology,Copiers,Copiers Product 26,4,813.19,94.38
+ORD-0563,2024-12-25,Customer 062,Corporate,East,Florida,Furniture,Furnishings,Furnishings Product 16,3,146.26,9.19
+ORD-0564,2024-05-12,Customer 084,Consumer,East,Illinois,Technology,Machines,Machines Product 29,5,1340.41,260.03
+ORD-0565,2025-10-11,Customer 124,Corporate,West,Florida,Technology,Accessories,Accessories Product 25,8,1177.73,224.28
+ORD-0566,2024-06-21,Customer 087,Home Office,South,California,Technology,Phones,Phones Product 07,4,909.93,1.36
+ORD-0567,2024-06-15,Customer 053,Home Office,West,Georgia,Furniture,Bookcases,Bookcases Product 11,8,1587.22,221.43
+ORD-0568,2024-07-01,Customer 029,Home Office,East,Illinois,Office Supplies,Labels,Labels Product 30,8,2043.71,87.25
+ORD-0569,2025-04-14,Customer 014,Consumer,East,Florida,Office Supplies,Paper,Paper Product 13,2,336.9,9.71
+ORD-0570,2025-02-20,Customer 124,Corporate,Central,Texas,Office Supplies,Paper,Paper Product 30,3,408.98,79.7
+ORD-0571,2025-11-23,Customer 100,Consumer,East,California,Office Supplies,Storage,Storage Product 19,4,406.55,36.09
+ORD-0572,2024-10-30,Customer 148,Consumer,South,Florida,Office Supplies,Labels,Labels Product 29,7,61.83,18.28
+ORD-0573,2024-07-25,Customer 149,Consumer,South,Washington,Technology,Phones,Phones Product 02,5,789.13,412.34
+ORD-0574,2024-02-05,Customer 134,Consumer,Central,Georgia,Furniture,Furnishings,Furnishings Product 04,1,236.5,56.43
+ORD-0575,2024-01-06,Customer 152,Consumer,East,Georgia,Technology,Accessories,Accessories Product 01,1,27.12,4.19
+ORD-0576,2024-09-29,Customer 023,Consumer,South,Illinois,Office Supplies,Storage,Storage Product 22,1,162.64,4.58
+ORD-0577,2025-11-06,Customer 094,Home Office,South,Georgia,Technology,Copiers,Copiers Product 03,6,1406.35,76.96
+ORD-0578,2025-01-17,Customer 125,Home Office,East,Washington,Office Supplies,Storage,Storage Product 15,2,534.0,132.29
+ORD-0579,2025-10-14,Customer 119,Corporate,East,Florida,Technology,Machines,Machines Product 15,8,2193.89,162.32
+ORD-0580,2024-03-15,Customer 052,Consumer,East,California,Office Supplies,Binders,Binders Product 05,1,40.32,4.35
+ORD-0581,2024-03-09,Customer 036,Corporate,East,Georgia,Office Supplies,Paper,Paper Product 16,6,1510.74,335.3
+ORD-0582,2025-08-31,Customer 152,Consumer,East,Illinois,Office Supplies,Binders,Binders Product 05,1,256.96,19.11
+ORD-0583,2024-03-18,Customer 137,Consumer,Central,California,Technology,Phones,Phones Product 11,1,149.15,11.48
+ORD-0584,2024-02-07,Customer 029,Corporate,East,Ohio,Office Supplies,Storage,Storage Product 23,3,659.09,33.52
+ORD-0585,2024-10-21,Customer 108,Consumer,West,New York,Furniture,Bookcases,Bookcases Product 27,8,2064.23,270.89
+ORD-0586,2025-11-06,Customer 134,Consumer,West,Georgia,Furniture,Tables,Tables Product 24,6,293.87,39.54
+ORD-0587,2025-05-18,Customer 092,Consumer,East,Illinois,Office Supplies,Labels,Labels Product 19,6,545.69,35.44
+ORD-0588,2024-03-13,Customer 034,Consumer,Central,New York,Furniture,Tables,Tables Product 01,5,227.82,4.1
+ORD-0589,2025-09-03,Customer 067,Home Office,South,Ohio,Office Supplies,Labels,Labels Product 25,1,164.63,-2.14
+ORD-0590,2025-09-07,Customer 008,Consumer,West,Washington,Furniture,Tables,Tables Product 28,4,374.38,49.97
+ORD-0591,2025-08-07,Customer 089,Consumer,West,Texas,Furniture,Furnishings,Furnishings Product 26,4,635.53,109.96
+ORD-0592,2025-10-20,Customer 096,Corporate,Central,Washington,Technology,Machines,Machines Product 18,3,296.77,41.75
+ORD-0593,2024-06-24,Customer 075,Consumer,South,Washington,Furniture,Bookcases,Bookcases Product 06,6,581.94,212.15
+ORD-0594,2025-12-16,Customer 179,Corporate,East,Georgia,Furniture,Bookcases,Bookcases Product 09,8,576.39,105.94
+ORD-0595,2024-08-22,Customer 118,Consumer,East,Washington,Office Supplies,Paper,Paper Product 25,1,153.88,52.72
+ORD-0596,2025-08-08,Customer 143,Corporate,West,Illinois,Technology,Accessories,Accessories Product 09,7,515.8,187.43
+ORD-0597,2025-02-26,Customer 097,Consumer,East,Texas,Technology,Phones,Phones Product 30,7,1055.45,214.59
+ORD-0598,2025-07-23,Customer 087,Consumer,West,California,Furniture,Chairs,Chairs Product 24,8,1138.75,-10.74
+ORD-0599,2025-04-03,Customer 083,Corporate,West,Ohio,Furniture,Bookcases,Bookcases Product 13,7,304.75,22.59
+ORD-0600,2025-04-14,Customer 107,Consumer,South,Georgia,Furniture,Tables,Tables Product 04,7,1037.95,128.02
